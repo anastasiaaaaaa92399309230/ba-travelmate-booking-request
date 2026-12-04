@@ -1,1 +1,3 @@
-This is a folder for all files with requirements. 
+# Documentation
+
+This folder is used to store project documentation for TravelMate, including the BRD (Business Requirements Document).
